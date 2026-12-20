@@ -36,3 +36,13 @@ The study provides a repeatable way to compare DG placement and sizing across ch
 ## Source
 
 Saudi IEEE 33 DG report package, December 2026, Table 12 (p. 36) and Table 14 (p. 38). The report cites the SERA Annual Statistical Booklet for Electricity 2024 for the hourly load shapes and the IEEE 33-bus benchmark for feeder data.
+
+## About Us
+
+We are the EEN 499 electrical engineering graduation project team at King Abdulaziz University, Faculty of Engineering Rabigh. Our work focuses on distributed generation placement and sizing on the IEEE 33-bus feeder under Saudi load profiles.
+
+| Team member | Email | Phone |
+|---|---|---|
+| Ammar Yahya Abuhadiya | [a.yabuhadiya@gmail.com](mailto:a.yabuhadiya@gmail.com) | [+966 55 330 8010](tel:+966553308010) |
+| Abdullah Faisal Alyousif | [af.alyoussif@gmail.com](mailto:af.alyoussif@gmail.com) | [+966 50 760 3127](tel:+966507603127) |
+| Yaseen Hassan Aljifri | [yhmj357@gmail.com](mailto:yhmj357@gmail.com) | [+966 59 903 6041](tel:+966599036041) |
