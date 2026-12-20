@@ -1,0 +1,3 @@
+Design,DG_Buses,DG_Sizes_MW,TotalDG_MW,Penetration_pct_of_peak,PowerFactor
+One DG,"6","2.050",2.05,55.1816958277254,0.95
+Two DGs,"13, 30","0.650, 0.950",1.6,43.0686406460296,0.95
