@@ -8,9 +8,13 @@ We studied where to place distributed generators (DGs) and how large they should
 
 Power flowing through distribution lines produces losses and voltage drops. A DG can supply nearby loads, but its location and capacity affect the benefit. An oversized unit can export power upstream during low demand.
 
+![Saudi 24-hour feeder demand profiles](https://raw.githubusercontent.com/kau-e60/EEN499-IEEE33-DG-Saudi/main/EEN499%20IEEE%2033%20bus%20%28E60%29/EEN499%20IEEE%2033%20bus%20%28E60%29/Saudi%20IEEE%2033%20BUS/figures/Saudi_load_profiles.png)
+
 ## Our solution
 
 We used MATLAB and MATPOWER to evaluate the base case, one DG and two DGs across summer and winter weekdays and weekends. Each design was checked at 96 hourly operating points. We screened locations and sizes, refined promising candidates and required bus voltages to remain between 0.95 and 1.05 p.u. We ranked feasible designs by weighted daily active energy loss. The selected designs were also checked in ETAP at the original IEEE load.
+
+![Selected DG locations and capacities](https://raw.githubusercontent.com/kau-e60/EEN499-IEEE33-DG-Saudi/main/EEN499%20IEEE%2033%20bus%20%28E60%29/EEN499%20IEEE%2033%20bus%20%28E60%29/Saudi%20IEEE%2033%20BUS/figures/DG_locations_and_capacities.png)
 
 ## Results from the report
 
@@ -21,7 +25,13 @@ We used MATLAB and MATPOWER to evaluate the base case, one DG and two DGs across
 | Weighted active loss | 2.549 MWh/day | 1.047 MWh/day | 0.725 MWh/day |
 | Active loss reduction vs. no DG | Baseline | 58.93% | 71.58% |
 | Lowest voltage across 96 hours | 0.9131 p.u. | 0.9500 p.u. | 0.9687 p.u. |
-| Under-voltage bus-hours | 859 | 0 | 0 |
+| Under-voltage bus-hours, sum across four days | 859 | 0 | 0 |
+
+The CSV also reports a weighted under-voltage count of 213.57 bus-hours for the base case. The 859 above is the unweighted sum of 424 and 435 across the two summer days.
+
+![Bus voltage profiles at the critical hours](https://raw.githubusercontent.com/kau-e60/EEN499-IEEE33-DG-Saudi/main/EEN499%20IEEE%2033%20bus%20%28E60%29/EEN499%20IEEE%2033%20bus%20%28E60%29/Saudi%20IEEE%2033%20BUS/figures/Voltage_profile_at_critical_hours.png)
+
+![Comparison across the four scenarios](https://raw.githubusercontent.com/kau-e60/EEN499-IEEE33-DG-Saudi/main/EEN499%20IEEE%2033%20bus%20%28E60%29/EEN499%20IEEE%2033%20bus%20%28E60%29/Saudi%20IEEE%2033%20BUS/figures/Final_scenario_comparison.png)
 
 ## Expected impact and added value
 
@@ -31,7 +41,7 @@ The study provides a repeatable way to compare DG placement and sizing across ch
 
 ## Project materials
 
-[Project presentation](Project_Presentation.pptx) includes the study summary and team contacts. The uploaded project folder contains MATLAB files, tables and figures.
+[Project presentation](Project_Presentation.pptx) includes the study summary and team contacts. The uploaded project folder contains MATLAB files, tables and figures. See [final comparison CSV](https://github.com/kau-e60/EEN499-IEEE33-DG-Saudi/blob/main/EEN499%20IEEE%2033%20bus%20%28E60%29/EEN499%20IEEE%2033%20bus%20%28E60%29/Saudi%20IEEE%2033%20BUS/tables/Final_Comparison.csv) and [scenario improvements CSV](https://github.com/kau-e60/EEN499-IEEE33-DG-Saudi/blob/main/EEN499%20IEEE%2033%20bus%20%28E60%29/EEN499%20IEEE%2033%20bus%20%28E60%29/Saudi%20IEEE%2033%20BUS/tables/Scenario_Improvements.csv).
 
 ## Source
 
