@@ -1,5 +1,7 @@
 # IEEE 33-Bus DG Optimization under Saudi Load Profiles
 
+**Live demo:** https://kau-e60.github.io/EEN499-IEEE33-DG-Saudi/ (home page and simulator; runs in the browser, no install)
+
 Graduation project (EEN 499), Department of Electrical Engineering, Faculty of Engineering Rabigh, King Abdulaziz University.
 
 We studied where to place distributed generators (DGs) and how large they should be on the standard IEEE 33-bus radial feeder. The model applies four representative Saudi daily load profiles. The feeder is a benchmark and does not represent an actual Saudi network.
