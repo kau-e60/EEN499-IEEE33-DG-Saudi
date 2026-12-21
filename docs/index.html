@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IEEE-33 DG Planner: EEN 499 Graduation Project, KAU Rabigh</title>
+<meta name="description" content="24-hour DG siting and sizing on the IEEE 33-bus feeder under Saudi load profiles. EEN 499 graduation project, Section E60, King Abdulaziz University, Rabigh.">
+<link rel="icon" href="assets/logo.webp">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/theme.js"></script>
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topnav">
+  <div class="shell">
+    <a class="brand" href="index.html"><img src="assets/logo.webp" alt="Project logo" width="34" height="34">IEEE-33 DG Planner</a>
+    <nav aria-label="Sections"><a href="#project">Project</a><a href="#results">Results</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
+    <div class="acts">
+      <a class="hbtn small pri launch" href="simulator.html">Launch simulator</a>
+      <button class="hbtn small theme-btn" type="button" data-theme-toggle aria-pressed="false" title="Switch light or dark theme"><span class="ti" aria-hidden="true"></span><span class="tl">Dark</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- B3) Hero -->
+  <section class="shell hero" aria-labelledby="hero-t">
+    <div>
+      <p class="eyebrow">EEN 499 Graduation Project, KAU Rabigh</p>
+      <h1 id="hero-t"><span>The right size,</span><span>at the right bus,</span><span>every hour.</span></h1>
+      <p>We study where to place distributed generators on the IEEE 33-bus feeder, and how large to make them, when the load follows Saudi daily curves over 24 hours. The simulator runs every hour and shows how losses and voltages change.</p>
+      <div class="ctas">
+        <a class="hbtn pri" href="simulator.html">Try the simulator</a>
+        <a class="hbtn" href="https://github.com/kau-e60/EEN499-IEEE33-DG-Saudi" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+    </div>
+    <figure>
+      <img src="assets/hero-feeder.webp" width="1264" height="848" alt="AI-generated illustration of a distribution feeder in a residential district, with a pad-mounted transformer, a PV array and a gas DG unit">
+    </figure>
+  </section>
+
+  <!-- B4) Results: report numbers only, each with its source -->
+  <section id="results" aria-labelledby="res-t">
+    <div class="shell">
+      <p class="eyebrow">Results</p>
+      <h2 class="big" id="res-t">Two small DGs, a full day of load</h2>
+      <!-- DRAFT: Ammar rewrites -->
+      <p class="lead">Study: 2 DGs (bus 13, 0.65 MW and bus 30, 0.95 MW, gas, PF 0.95) compared with the feeder without DG, over 4 typical days of 24 hours.</p>
+      <div class="stats">
+        <div class="stat"><span class="num">71.58 <small>%</small></span><span class="what">daily real power loss reduction</span><span class="src-tag">Report Table 18</span></div>
+        <div class="stat"><span class="num">859 <small>to</small> 0</span><span class="what">under-voltage bus-hours</span><span class="src-tag">Report Table 18</span></div>
+        <div class="stat"><span class="num">0.9131 <small>to</small> 0.9687</span><span class="what">worst bus voltage (p.u.)</span><span class="src-tag">Report Table 18</span></div>
+        <div class="stat"><span class="num">1.60 <small>MW</small></span><span class="what">total DG, 22 % less than one DG (2.05 MW)</span><span class="src-tag">Report Table 18</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- B5) Problem, Method, Result -->
+  <section id="project" aria-labelledby="pmr-t">
+    <div class="shell">
+      <p class="eyebrow">Project</p>
+      <h2 class="big" id="pmr-t">From load curves to a sized design</h2>
+      <div class="pmr">
+        <article class="pm-card">
+          <span class="k">Problem</span>
+          <h3>Losses and low voltage at the feeder end</h3>
+          <!-- DRAFT: Ammar rewrites -->
+          <p>On a radial feeder, losses and voltage drop grow toward the far buses when the load is high. Saudi load changes through the day and between seasons, so a design checked at one load level may not hold for all 24 hours.</p>
+        </article>
+        <article class="pm-card">
+          <span class="k">Method</span>
+          <h3>Three steps</h3>
+          <ol class="steps">
+            <li><span>SERA 2024 Saudi load curves<small>SERA Statistical Booklet 2024, pp. 47-48</small></span></li>
+            <li><span>4 typical days x 24 h x 33 buses<small>a power flow for every hour of every typical day</small></span></li>
+            <li><span>Planning Engine<small>minimum capacity under the 7 criteria</small></span></li>
+          </ol>
+        </article>
+        <article class="pm-card">
+          <span class="k">Result</span>
+          <h3>Two DGs instead of one</h3>
+          <!-- DRAFT: Ammar rewrites -->
+          <p>Two gas DGs at bus 13 (0.65 MW) and bus 30 (0.95 MW) use 1.60 MW in total, against 2.05 MW for one DG at bus 6, and remove every under-voltage bus-hour. Source: Report Table 18.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission and Vision -->
+  <section aria-label="Mission and vision">
+    <div class="shell mv">
+      <div>
+        <h3>Mission</h3>
+        <!-- DRAFT: Ammar rewrites -->
+        <p>Show, with open data and a model anyone can check, how the location and size of a DG change losses and voltages on a distribution feeder under Saudi load profiles.</p>
+      </div>
+      <div>
+        <h3>Vision</h3>
+        <!-- DRAFT: Ammar rewrites -->
+        <p>A planning demo that students and engineers can open offline, change, and verify against the published report, hour by hour.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- B6) Team -->
+  <section id="team" aria-labelledby="team-t">
+    <div class="shell">
+      <p class="eyebrow">Team</p>
+      <h2 class="big" id="team-t">The people behind the project</h2>
+      <div class="team-grid">
+        <article class="member">
+          <img src="assets/team/ammar.webp" width="600" height="600" alt="Ammar Yahya Abuhadiya" loading="lazy">
+          <h3>Ammar Yahya Abuhadiya</h3>
+          <p class="role">Team Leader, Electrical Engineer</p>
+          <div class="bio-wrap">
+            <p class="bio" id="bio-ammar">Electrical engineer from King Abdulaziz University and a trainee engineer at Saudi Energy (National Grid SA). He has worked on 9 projects, holds local and international awards, and has competed in several hackathons. His focus is tangible electrical impact: finding where power is lost and estimating what each fix will save, as in this project, which cut daily feeder losses by 71.58%.</p>
+            <button class="bio-more" type="button" aria-expanded="false" aria-controls="bio-ammar" hidden>More</button>
+          </div>
+          <a class="hbtn small li" href="https://www.linkedin.com/in/ammar-abuhadiya" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9 2h5v5h-1.5V4.6L7.5 9.6 6.4 8.5l5-5H9V2zM3 4h4v1.5H4.5v6h6V9H12v4H3V4z"/></svg>LinkedIn</a>
+        </article>
+        <article class="member">
+          <img src="assets/team/abdullah.webp" width="600" height="600" alt="Abdullah Faisal Alyousif" loading="lazy">
+          <h3>Abdullah Faisal Alyousif</h3>
+          <p class="role">Electrical Engineer</p>
+          <div class="bio-wrap">
+            <p class="bio" id="bio-abdullah">Electrical engineering senior specializing in power systems, with a foundation in communications. Focused on DG optimization, distribution grid stability and electrical prototyping. Skilled in MATLAB, ETAP and Python for power grid optimization and practical electrical design.</p>
+            <button class="bio-more" type="button" aria-expanded="false" aria-controls="bio-abdullah" hidden>More</button>
+          </div>
+          <a class="hbtn small li" href="https://www.linkedin.com/in/abdullah-alyousif-147a9b457" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9 2h5v5h-1.5V4.6L7.5 9.6 6.4 8.5l5-5H9V2zM3 4h4v1.5H4.5v6h6V9H12v4H3V4z"/></svg>LinkedIn</a>
+        </article>
+        <article class="member">
+          <img src="assets/team/yaseen.webp" width="600" height="600" alt="Yaseen Hassan Aljifri" loading="lazy">
+          <h3>Yaseen Hassan Aljifri</h3>
+          <p class="role">Electrical Engineer | Networking and Programming</p>
+          <div class="bio-wrap">
+            <p class="bio" id="bio-yaseen">Electrical engineering student close to graduation from King Abdulaziz University, with hands-on experience in simulation and problem-solving through code. Worked on the code for the two-DG optimization of the IEEE 33-bus system.</p>
+            <button class="bio-more" type="button" aria-expanded="false" aria-controls="bio-yaseen" hidden>More</button>
+          </div>
+          <a class="hbtn small li" href="https://www.linkedin.com/in/yaseen-aljifri-1b1144416" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9 2h5v5h-1.5V4.6L7.5 9.6 6.4 8.5l5-5H9V2zM3 4h4v1.5H4.5v6h6V9H12v4H3V4z"/></svg>LinkedIn</a>
+        </article>
+      </div>
+      <p class="supers"><b>Supervisors:</b> Dr. Abdulrahman Almazroui, Dr. Faisal Albeladi</p>
+    </div>
+  </section>
+
+  <!-- B7) What you can do -->
+  <section id="do" aria-labelledby="do-t">
+    <div class="shell">
+      <p class="eyebrow">What you can do</p>
+      <h2 class="big" id="do-t">Run the feeder yourself</h2>
+      <div class="do-grid one">
+        <article class="do-card">
+          <h3>Simulator <span class="pill live">Live</span></h3>
+          <!-- DRAFT: Ammar rewrites -->
+          <p>Pick a typical day and hour, place up to two DGs, and read losses, voltages and substation power for all 24 hours. The Planning Engine suggests the smallest design that meets the 7 criteria.</p>
+          <a class="hbtn pri" href="simulator.html">Open the simulator</a>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="contact">
+  <div class="foot-in">
+    <div class="foot-about">
+      <h2>IEEE-33 DG Planner</h2>
+      <p class="foot-line">EEN 499 Senior Project, Section E60, KAU Faculty of Engineering, Rabigh.</p>
+      <p class="foot-mail">Project email: <a href="mailto:uyj.een499.e60@gmail.com">uyj.een499.e60@gmail.com</a></p>
+      <p class="credits"><b>Data credits:</b> IEEE 33-bus (Baran and Wu, 1989); MATPOWER case33bw; SERA Statistical Booklet 2024.</p>
+    </div>
+    <div class="foot-side">
+      <div class="qr-wrap"><div id="gh-qr" data-qr="https://github.com/kau-e60/EEN499-IEEE33-DG-Saudi"></div>
+        <a id="gh-link" href="https://github.com/kau-e60/EEN499-IEEE33-DG-Saudi" rel="noopener">github.com/kau-e60/EEN499-IEEE33-DG-Saudi</a></div>
+    </div>
+  </div>
+  <p class="foot-bottom">&copy; 2026 EEN 499 Team, Section E60, King Abdulaziz University. All rights reserved.</p>
+</footer>
+
+<script src="vendor/qrcode.js"></script>
+<script src="js/qr.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
