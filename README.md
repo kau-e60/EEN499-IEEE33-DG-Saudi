@@ -1,6 +1,6 @@
 # IEEE 33-Bus DG Optimization under Saudi Load Profiles
 
-**Live demo:** https://kau-e60.github.io/EEN499-IEEE33-DG-Saudi/ (home page and simulator; runs in the browser, no install)
+Live demo: https://kau-e60.github.io/EEN499-DG-Demo/
 
 Graduation project (EEN 499), Department of Electrical Engineering, Faculty of Engineering Rabigh, King Abdulaziz University.
 
